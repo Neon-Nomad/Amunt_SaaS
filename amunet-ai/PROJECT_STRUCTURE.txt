@@ -1,0 +1,68 @@
+.
+├── PROJECT_STRUCTURE.txt
+├── README.md
+├── app
+│   ├── app
+│   │   ├── README.md
+│   │   ├── index.html
+│   │   ├── package.json
+│   │   ├── postcss.config.js
+│   │   ├── public
+│   │   │   └── manifest.json
+│   │   ├── src
+│   │   │   ├── App.tsx
+│   │   │   ├── components
+│   │   │   ├── context
+│   │   │   ├── hooks
+│   │   │   ├── index.css
+│   │   │   ├── main.tsx
+│   │   │   ├── pages
+│   │   │   ├── services
+│   │   │   └── utils
+│   │   ├── tailwind.config.js
+│   │   ├── tsconfig.json
+│   │   ├── tsconfig.node.json
+│   │   ├── vercel.json
+│   │   └── vite.config.ts
+│   ├── scripts
+│   │   └── generate-placeholders.sh
+│   └── web-app-manifest-512x512.png
+├── backend
+│   └── backend
+│       ├── README.md
+│       ├── cloudbuild.yaml
+│       ├── package.json
+│       ├── src
+│       │   ├── controllers
+│       │   ├── db
+│       │   ├── middleware
+│       │   ├── routes
+│       │   ├── server.ts
+│       │   ├── services
+│       │   └── utils
+│       └── tsconfig.json
+└── marketing
+    ├── index.html
+    ├── message.isUser
+    ├── package.json
+    ├── plan.popular
+    ├── public
+    │   └── manifest.json
+    ├── src
+    │   ├── App.tsx
+    │   ├── components
+    │   │   ├── layout
+    │   │   └── ui
+    │   ├── hooks
+    │   │   └── useOfferTimer.ts
+    │   ├── index.css
+    │   ├── main.tsx
+    │   └── pages
+    │       ├── Contact.tsx
+    │       ├── Home.tsx
+    │       └── Pricing.tsx
+    ├── tailwind.config.js
+    ├── vercel.json
+    └── vite.config.ts
+
+28 directories, 37 files
